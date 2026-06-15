@@ -1,0 +1,7 @@
+criterion,fc_threshold,padj_threshold,n_DEGs,n_up,n_down,pct_of_expressed,core_genes_retained,core_genes_list
+Original (padj<0.05),,0.05,6777,3547,3230,50.118325691465756,19,"Ogt, Oga, Nfe2l2, Hmox1, Nqo1, Gclc, Gclm, Slc7a11, Gpx4, Txnrd1, Gsr, Fth1, Ftl1, Sqstm1, Prdx1, Acsl4, Ptgs2, Sat1, Gsk3a"
+padj<0.05 & |log2FC|>=0.5,0.5,0.05,5316,2795,2521,39.313710989498595,14,"Ogt, Nfe2l2, Hmox1, Nqo1, Gclc, Gclm, Slc7a11, Txnrd1, Gsr, Ftl1, Sqstm1, Acsl4, Ptgs2, Sat1"
+padj<0.05 & |log2FC|>=1.0,1.0,0.05,2461,1368,1093,18.199970418577134,6,"Hmox1, Slc7a11, Txnrd1, Ftl1, Ptgs2, Sat1"
+padj<0.01,,0.01,5310,2859,2451,39.26933885519894,18,"Ogt, Oga, Nfe2l2, Hmox1, Nqo1, Gclc, Gclm, Slc7a11, Txnrd1, Gsr, Fth1, Ftl1, Sqstm1, Prdx1, Acsl4, Ptgs2, Sat1, Gsk3a"
+padj<0.01 & |log2FC|>=0.5,0.5,0.01,4594,2490,2104,33.9742641621062,14,"Ogt, Nfe2l2, Hmox1, Nqo1, Gclc, Gclm, Slc7a11, Txnrd1, Gsr, Ftl1, Sqstm1, Acsl4, Ptgs2, Sat1"
+padj<0.01 & |log2FC|>=1.0,1.0,0.01,2225,1254,971,16.45466646945718,6,"Hmox1, Slc7a11, Txnrd1, Ftl1, Ptgs2, Sat1"

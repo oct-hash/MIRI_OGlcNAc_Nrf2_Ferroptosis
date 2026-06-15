@@ -1,0 +1,2 @@
+analysis,dataset,method,n_permutations,n_genes_tested,real_sig_P0.05,null_mean_sig,null_std_sig,fold_enrichment,empirical_fdr_P0.05,reference
+Label-shuffling permutation FDR calibration,GSE193997 (Sham n=3 vs IR 6h n=3),Welch's t-test per gene,100,19991,7769,1219.44,2419.4455576433206,6.370957160663911,0.15699404117768356,Li et al. (2022) Genome Biology 23:79

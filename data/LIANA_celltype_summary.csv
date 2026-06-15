@@ -1,0 +1,10 @@
+cell_type,n_sent,n_received,top_sending_to,top_receiving_from
+B_Cell,3331,3114,"Neutrophil(LAMA2-RPSA), Macrophage(LAMA2-RPSA), Fibroblast(LAMA2-RPSA)","Cardiomyocyte(VEGFA-NRP1), Cardiomyocyte(VEGFA-ITGB1), Macrophage(ALCAM-NRP1)"
+Cardiomyocyte,3612,3649,"Endothelial(VEGFA-NRP1), Neutrophil(LAMA2-RPSA), Fibroblast(LAMA2-RPSA)","Cardiomyocyte(VEGFA-NRP1), Macrophage(ALCAM-NRP1), Fibroblast(FN1-ITGA9)"
+Endothelial,4104,4077,"Endothelial(SPARC-ENG), Neutrophil(APP-RPSA), Macrophage(VWF-LRP1)","Cardiomyocyte(VEGFA-NRP1), Fibroblast(SPARC-ENG), Neutrophil(SPARC-ENG)"
+Fibroblast,4505,4607,"Endothelial(SPARC-ENG), Fibroblast(VCAN-ITGB1), Neutrophil(LAMA2-RPSA)","Pericyte(LAMA2-RPSA), Cardiomyocyte(LAMA2-RPSA), Cardiomyocyte(VEGFA-ITGB1)"
+Macrophage,4037,4148,"Endothelial(LGALS3-ENG), Endothelial(ALCAM-NRP1), Fibroblast(VCAN-ITGB1)","Pericyte(LAMA2-RPSA), Cardiomyocyte(LAMA2-RPSA), Cardiomyocyte(VEGFA-ITGB1)"
+Neutrophil,3952,3990,"Endothelial(SPARC-ENG), Fibroblast(VCAN-ITGB1), SmoothMuscle(VCAN-ITGB1)","Pericyte(LAMA2-RPSA), Cardiomyocyte(LAMA2-RPSA), Endothelial(APP-RPSA)"
+Pericyte,3761,3615,"Neutrophil(LAMA2-RPSA), Fibroblast(LAMA2-RPSA), Macrophage(LAMA2-RPSA)","Cardiomyocyte(VEGFA-ITGB1), Cardiomyocyte(VEGFA-NRP1), Neutrophil(VCAN-ITGB1)"
+SmoothMuscle,4249,4149,"Endothelial(SPARC-ENG), Macrophage(CCN2-ITGAM), Macrophage(SPP1-CD44)","Cardiomyocyte(VEGFA-ITGB1), Neutrophil(VCAN-ITGB1), Macrophage(VCAN-ITGB1)"
+T_Cell,3254,3456,"Neutrophil(LAMA2-RPSA), Fibroblast(LAMA2-RPSA), Macrophage(LAMA2-RPSA)","Cardiomyocyte(VEGFA-NRP1), Cardiomyocyte(VEGFA-ITGB1), Macrophage(ALCAM-NRP1)"

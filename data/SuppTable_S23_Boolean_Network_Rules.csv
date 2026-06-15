@@ -1,0 +1,34 @@
+﻿# Supplementary Table S23: Boolean Network Logical Rules (27 nodes, 30 rules)
+# Source: manuscript_build/boolean_robustness.py
+# Update mode: Synchronous; Convergence: 200 steps or cyclic attractor
+Node,Layer,Rule_Type,Logical_Rule,Description
+IR_Stress,Input,Fixed,IR_Stress(t+1) = IR_Stress(t),"Fixed per condition; 1 in I/R, 0 in Sham"
+Ischemia,Input,Fixed,Ischemia(t+1) = Ischemia(t),"Fixed per condition; 1 in I/R, 0 in Sham"
+AMPK,Input,Activation,AMPK(t+1) = Ischemia(t),AMPK activated by ischemia; energy stress sensor
+OGT,O-GlcNAc,Activation,OGT(t+1) = AMPK(t) AND NOT IR_Stress(t),OGT suppressed during I/R via AMPK inactivation
+OGA,O-GlcNAc,Deactivation,OGA(t+1) = NOT IR_Stress(t),OGA transcriptionally downregulated at 6h I/R
+O_GlcNAc,O-GlcNAc,Activation,O_GlcNAc(t+1) = OGT(t),O-GlcNAc depends on OGT activity
+KEAP1,Nrf2_Reg,Deactivation,KEAP1(t+1) = 1 AND NOT SQSTM1(t) AND NOT Autophagy(t),KEAP1 degraded by p62/SQSTM1-mediated autophagy
+Nrf2,Nrf2_Reg,Complex,Nrf2(t+1) = (Nrf2(t) OR NOT KEAP1(t)) AND NOT (GSK3B(t) AND bTrCP(t)),Nrf2 stabilized when KEAP1 inhibited; degraded by GSK3B-bTrCP
+SQSTM1,Nrf2_Reg,Fixed,SQSTM1(t+1) = SQSTM1(t),Fixed per condition; p62 upregulated in I/R
+BACH1,Nrf2_Reg,Activation,BACH1(t+1) = IR_Stress(t),BACH1 induced by I/R stress; competes with Nrf2
+MAF,Nrf2_Reg,Fixed,MAF(t+1) = MAF(t),Fixed per condition; small MAF required for Nrf2 transcription
+GSK3B,Nrf2_Reg,Complex,GSK3B(t+1) = IR_Stress(t) AND NOT mTOR(t),GSK3B activated by stress; inhibited by mTOR
+bTrCP,Nrf2_Reg,Activation,bTrCP(t+1) = GSK3B(t),beta-TrCP targets phosphorylated Nrf2 for ubiquitination
+SLC7A11,Nrf2_Target,Activation,SLC7A11(t+1) = Nrf2(t) AND MAF(t),BACH1-insensitive ARE target; cystine transporter
+GPX4,Nrf2_Target,Activation,GPX4(t+1) = Nrf2(t) AND MAF(t),BACH1-insensitive ARE target; anti-ferroptotic
+G6PDX,Nrf2_Target,Activation,G6PDX(t+1) = Nrf2(t) AND MAF(t),BACH1-insensitive ARE target; NADPH production
+HMOX1,Nrf2_Target,Activation,HMOX1(t+1) = Nrf2(t) AND MAF(t),BACH1-insensitive ARE target; heme oxygenase
+GCLC,Nrf2_Target,Activation,GCLC(t+1) = Nrf2(t) AND MAF(t),BACH1-insensitive ARE target; GSH synthesis rate-limiting
+NQO1,Nrf2_Target,Complex,NQO1(t+1) = Nrf2(t) AND MAF(t) AND NOT BACH1(t),BACH1-sensitive ARE target; quinone reductase
+PRDX1,Nrf2_Target,Complex,PRDX1(t+1) = Nrf2(t) AND MAF(t) AND NOT BACH1(t),BACH1-sensitive ARE target; peroxiredoxin
+ACSL4,Ferroptosis,Fixed,ACSL4(t+1) = ACSL4(t),Fixed per condition; ferroptosis driver
+GSH,Ferroptosis,Activation,GSH(t+1) = GCLC(t),GSH synthesis depends on GCLC activity
+GPX4_Active,Ferroptosis,Activation,GPX4_Active(t+1) = GPX4(t) AND GSH(t),Active GPX4 requires protein expression AND GSH cofactor
+LipidPerox,Ferroptosis,Complex,LipidPerox(t+1) = IR_Stress(t) AND (ACSL4(t) OR NOT GPX4_Active(t)),Lipid peroxidation driven by I/R stress when ACSL4 ON or GPX4 inactive
+Inflammation,CrossTalk,Activation,Inflammation(t+1) = IR_Stress(t),Sterile inflammation upon I/R
+mTOR,CrossTalk,Complex,mTOR(t+1) = NOT AMPK(t) OR Autophagy(t),mTOR inhibited by AMPK; autophagy feedback
+Autophagy,CrossTalk,Complex,Autophagy(t+1) = IR_Stress(t) AND NOT mTOR(t),Autophagy induced by I/R; suppressed by mTOR
+Ferroptosis,Output,Complex,Ferroptosis(t+1) = LipidPerox(t) AND NOT GPX4_Active(t),Ferroptosis: lipid peroxidation without GPX4 protection
+CellSurvival,Output,Negation,CellSurvival(t+1) = NOT Ferroptosis(t),Cell survival = absence of ferroptotic death
+CardiacStress,Output,Complex,CardiacStress(t+1) = IR_Stress(t) AND (Inflammation(t) OR LipidPerox(t)),Cardiac stress from I/R + inflammation or lipid peroxidation

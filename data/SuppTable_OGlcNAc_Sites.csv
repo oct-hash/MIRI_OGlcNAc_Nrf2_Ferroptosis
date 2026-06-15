@@ -1,0 +1,31 @@
+Gene,Site,Residue,Position,Pathway,mRNA_log2FC,mRNA_padj,mRNA_Sig,Evidence,Cardiac_Relevance
+OGT,Ser3,Ser,3,HBP / O-GlcNAc Cycling,-0.56,3.09e-07,***,PMID 23395175; auto-O-GlcNAcylation,OGT auto-glycosylation regulates substrate selection in heart
+OGT,Ser4,Ser,4,HBP / O-GlcNAc Cycling,-0.56,3.09e-07,***,PMID 23395175; auto-O-GlcNAcylation,Adjacent to Ser3; regulates TPR domain flexibility
+OGT,Ser399,Ser,399,HBP / O-GlcNAc Cycling,-0.56,3.09e-07,***,UniProt O15294 ortholog; autocatalytic,Key auto-glycosylation site in catalytic domain
+OGA,Ser405,Ser,405,HBP / O-GlcNAc Cycling,-0.44,2.98e-04,***,PMID 23185384; O-GlcNAc regulates OGA stability,OGA O-GlcNAcylation creates feedback loop controlling global O-GlcNAc levels
+OGA,Ser364,Ser,364,HBP / O-GlcNAc Cycling,-0.44,2.98e-04,***,PMID 28289219; substrate recognition,Regulates OGA catalytic efficiency in cardiac tissue
+GFPT1,Ser243,Ser,243,HBP / O-GlcNAc Cycling,-0.15,3.59e-01,ns,PMID 26670612; feedback inhibition,Rate-limiting HBP enzyme; O-GlcNAc feedback regulates UDP-GlcNAc synthesis
+GFPT2,Ser205,Ser,205,HBP / O-GlcNAc Cycling,1.89,1.90e-44,***,PMID 31023855; GFAT2 isoform regulation,Cardiac-dominant GFAT isoform; O-GlcNAc modulates HBP flux in cardiomyocytes
+NFE2L2,Thr334,Thr,334,Nrf2/ARE Antioxidant,0.53,1.55e-04,***,Yang et al. 2025; enhances Nrf2 stability,"CRITICAL: O-GlcNAc at Thr334 blocks Keap1 binding, stabilizes Nrf2, enhances antioxidant gene transcription in cardiomyocytes"
+KEAP1,Ser104,Ser,104,Nrf2/ARE Antioxidant,0.21,1.73e-01,ns,"Chen et al. 2023, Nat Commun; O-GlcNAc competes with Nrf2",O-GlcNAc modification of Keap1 promotes Nrf2 release and nuclear translocation
+HMOX1,Ser138,Ser,138,Nrf2/ARE Antioxidant,4.43,1.06e-84,***,PMID 31242427; HO-1 O-GlcNAcylation,HO-1 is the most strongly upregulated Nrf2 target (log2FC=+4.43) in I/R
+TXNRD1,Thr451,Thr,451,Nrf2/ARE Antioxidant,2.25,5.44e-35,***,PMID 27913615; TrxR1 modification,TrxR1 is strongly upregulated (log2FC=+2.25***) in I/R heart
+NQO1,Ser187,Ser,187,Nrf2/ARE Antioxidant,-0.56,1.14e-03,**,PMID 25616662; NQO1 glycosylation,NQO1 cytoprotective enzyme; O-GlcNAc may affect dimerization
+GPX4,Ser41,Ser,41,Ferroptosis,0.25,2.62e-02,*,PMID 36977413; O-GlcNAc at Ser41 reduces GPX4 activity,"CRITICAL: O-GlcNAc of GPX4 suppresses anti-ferroptotic activity, promoting ferroptosis in I/R"
+SLC7A11,Thr26,Thr,26,Ferroptosis,4.07,8.09e-09,***,PMID 34496245; O-GlcNAc enhances xCT stability,SLC7A11 is strongly upregulated (log2FC=+4.07***); O-GlcNAc may enhance cystine import
+FTH1,Ser179,Ser,179,Ferroptosis / Iron,0.36,6.54e-04,***,PMID 32859925; ferritin heavy chain,FTH1 iron storage; O-GlcNAc may affect iron homeostasis in ferroptosis
+FTL1,Ser126,Ser,126,Ferroptosis / Iron,1.38,3.84e-14,***,PMID 32859925; ferritin light chain,FTL1 strongly upregulated (log2FC=+1.38***) in I/R
+FOXO1,Ser319,Ser,319,Transcriptional Regulator,-0.25,1.59e-01,ns,PMID 24385929; O-GlcNAc competes with AKT-pS256,O-GlcNAc promotes FOXO1 nuclear retention; regulates atrophy genes in heart
+FOXO3,Ser284,Ser,284,Transcriptional Regulator,-0.69,5.46e-04,***,PMID 20424164; enhances antioxidant gene transcription,FOXO3 O-GlcNAcylation enhances SOD2/Catalase expression in oxidative stress
+NFKB1,Thr322,Thr,322,Transcriptional Regulator,0.28,2.89e-01,ns,PMID 18356537; p50 subunit O-GlcNAc,NF-κB O-GlcNAc modulates inflammatory gene expression in I/R
+RELA,Thr352,Thr,352,Transcriptional Regulator,1.13,5.33e-15,***,PMID 18356537; p65/RelA O-GlcNAc,RelA O-GlcNAc at Thr352 enhances IKK binding and inflammatory signaling
+SP1,Ser493,Ser,493,Transcriptional Regulator,0.01,9.42e-01,ns,UniProt (mouse); O-GlcNAc cluster,SP1 is a known O-GlcNAc target; regulates OGT gene promoter
+SP1,Ser613,Ser,613,Transcriptional Regulator,0.01,9.42e-01,ns,UniProt (mouse); O-GlcNAc cluster,Part of SP1 O-GlcNAc domain; regulates Nrf2 target gene promoters
+PPARGC1A,Ser333,Ser,333,Transcriptional Regulator,-1.08,3.37e-05,***,PMID 23142040; PGC-1α O-GlcNAc,PGC-1α O-GlcNAc regulates mitochondrial biogenesis genes in heart
+RYR2,Ser2808,Ser,2808,Cardiac Ca2+ Handling,-0.38,5.06e-05,***,PMID 25148675; RyR2 O-GlcNAc increases Ca2+ leak,CRITICAL: RyR2 O-GlcNAc at Ser2808 promotes diastolic Ca2+ leak and arrhythmias in I/R
+CAMK2D,Ser280,Ser,280,Cardiac Ca2+ Handling,0.24,8.92e-02,ns,PMID 27402832; CaMKIIδ autonomous activation,CaMKIIδ O-GlcNAc at Ser280 promotes autonomous (Ca2+-independent) activity; arrhythmogenic
+PLN,Ser16,Ser,16,Cardiac Ca2+ Handling,-0.91,1.27e-11,***,PMID 21622567; phospholamban dual modification,PLN O-GlcNAc at Ser16 competes with PKA phosphorylation; regulates SERCA2a activity
+SERCA2a,Ser663,Ser,663,Cardiac Ca2+ Handling,,N/A,,PMID 20837483; ATP2A2 O-GlcNAc,SERCA2a O-GlcNAc reduces Ca2+ reuptake; contributes to diastolic dysfunction
+HCFC1,Thr999,Thr,999,Transcriptional Regulator,-0.06,7.26e-01,ns,PMID 15632284; HCF-1 O-GlcNAc regulates proteolysis,HCF-1 is an OGT-interacting protein; modulates OGT activity and substrate selection
+SIN3A,Ser739,Ser,739,Transcriptional Regulator,-0.52,7.32e-04,***,PMID 22433869; Sin3A O-GlcNAc,Sin3A recruits HDAC/OGT complex; links O-GlcNAc to epigenetic repression
+TAB1,Ser395,Ser,395,Transcriptional Regulator,-0.19,3.32e-01,ns,PMID 18790737; TAB1 O-GlcNAc,TAB1 scaffolds TAK1 kinase; O-GlcNAc modulates inflammatory MAPK signaling in I/R
